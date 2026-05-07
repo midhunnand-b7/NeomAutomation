@@ -1,0 +1,253 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: tests\flight-booking.spec.js >> corporate flight booking search flow
+- Location: tests\flight-booking.spec.js:5:1
+
+# Error details
+
+```
+Test timeout of 150000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e8]:
+      - link [ref=e10] [cursor=pointer]:
+        - /url: /DashBoard/index
+        - img [ref=e11]
+      - generic:
+        - list
+      - generic "Notifications" [ref=e12]:
+        - list [ref=e13]:
+          - listitem [ref=e14]:
+            - link " 0" [ref=e15] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e16]: 
+              - generic [ref=e17]: "0"
+            - text: 
+      - generic [ref=e18]:
+        - list [ref=e19]:
+          - listitem "Currency" [ref=e20]:
+            - generic [ref=e22] [cursor=pointer]: SAR 
+          - listitem [ref=e23]:
+            - link "M" [ref=e24] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e25]:
+                - generic "midhunneom" [ref=e26]: M  
+                - text: 
+            - text:   
+        - text:  
+    - generic [ref=e28]:
+      - generic [ref=e32]:
+        - list [ref=e35]:
+          - listitem [ref=e36]: "Your Trip :"
+          - listitem [ref=e37]:
+            - strong [ref=e38]: Dammam (DMM) to Jeddah (JED)
+          - listitem [ref=e39]:
+            - text: "Depart :"
+            - strong [ref=e40]: Wed, 1 Jul
+          - listitem [ref=e41]:
+            - strong [ref=e42]: 1 Adult
+        - list [ref=e45]:
+          - listitem [ref=e46]:
+            - 'heading "Trip Purpose Type : Business" [level=4] [ref=e47]':
+              - text: "Trip Purpose Type :"
+              - strong [ref=e48]: Business
+          - listitem [ref=e49]:
+            - 'heading "Trip Purpose Reason : Business Trip Domestic" [level=4] [ref=e50]':
+              - text: "Trip Purpose Reason :"
+              - strong [ref=e51]: Business Trip Domestic
+      - generic [ref=e52]:
+        - tablist [ref=e55]:
+          - generic [ref=e56]:
+            - tab "Review Your Booking " [ref=e57]:
+              - heading "Review Your Booking " [level=4] [ref=e58]:
+                - button "Review Your Booking" [ref=e59]
+                - button "" [ref=e60] [cursor=pointer]:
+                  - generic [ref=e61]: 
+            - tabpanel "Review Your Booking " [ref=e63]:
+              - emphasis [ref=e64]
+              - generic [ref=e65]:
+                - generic [ref=e66]:
+                  - list [ref=e68]:
+                    - listitem [ref=e69]:
+                      - text: Depart Wed, 1 Jul 26
+                      - strong [ref=e70]: Dammam to Jeddah
+                    - listitem [ref=e71]:
+                      - generic [ref=e72]: In Policy 
+                      - strong [ref=e73]: 02h 10m
+                      - text: Total Trip Duration
+                  - generic [ref=e74]:
+                    - generic [ref=e75]:
+                      - img "AMADEUS-SAUDI" [ref=e76]
+                      - list [ref=e77]:
+                        - listitem [ref=e78]: Saudia
+                        - listitem [ref=e79]: SV - 1131
+                        - listitem [ref=e80]: 320,AIRBUS INDUSTRIE A320
+                        - listitem [ref=e81]: Economy
+                    - generic [ref=e82]:
+                      - heading "01:10" [level=5] [ref=e83]:
+                        - strong [ref=e84]: 01:10
+                      - heading "Wed, 1 Jul 26" [level=5] [ref=e85]
+                      - heading "Dammam King Fahad (DMM)" [level=6] [ref=e86]:
+                        - strong [ref=e87]: Dammam
+                        - text: King Fahad (DMM)
+                    - generic [ref=e90]:
+                      - heading "03:20" [level=5] [ref=e91]:
+                        - strong [ref=e92]: 03:20
+                      - heading "Wed, 1 Jul 26" [level=5] [ref=e93]
+                      - heading "Jeddah Jeddah Intl (JED)" [level=6] [ref=e94]:
+                        - strong [ref=e95]: Jeddah
+                        - text: Jeddah Intl (JED)
+                    - generic [ref=e97]:
+                      - list
+                  - paragraph [ref=e99]:
+                    - strong [ref=e100]: "Baggage Info :"
+                    - generic [ref=e101]: 
+                    - text: Check-in Baggage 1 Piece, Cabin Baggage 7 kg (Per Passenger)
+                - separator [ref=e102]
+                - link " Fare Rules" [ref=e103] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e104]: 
+                  - text: Fare Rules
+          - form [ref=e105]:
+            - generic [ref=e106]:
+              - heading "All Passengers" [level=4] [ref=e108]:
+                - generic [ref=e109]: All Passengers
+              - generic [ref=e111]:
+                - generic [ref=e112]:
+                  - img "Adult" [ref=e114]
+                  - heading "Adult" [level=3] [ref=e115]
+                  - paragraph [ref=e116]: 1/1 Added
+                - generic [ref=e119]:
+                  - generic [ref=e120]:
+                    - checkbox " MN Midhun Nand" [checked]
+                    - generic: 
+                  - generic [ref=e122]:
+                    - generic [ref=e123]: MN
+                    - text: Midhun Nand
+                  - generic "Edit" [ref=e124] [cursor=pointer]:
+                    - generic [ref=e125]: 
+          - generic [ref=e126]:
+            - tab "Payment" [ref=e127]:
+              - heading "Payment" [level=4] [ref=e128]:
+                - button "Payment" [ref=e129]
+            - text: 
+            - tabpanel "Payment" [ref=e130]:
+              - generic [ref=e131]:
+                - article [ref=e133]:
+                  - generic [ref=e134]:
+                    - list [ref=e135]:
+                      - listitem [ref=e136]:
+                        - link "Corporate Cards" [ref=e137]:
+                          - /url: "#CORPORATECARDS"
+                    - generic [ref=e139]: Payment settlement method is Corporate Card
+                    - paragraph [ref=e141]:
+                      - checkbox "I would like to send an Invoice email to the traveler." [ref=e142] [cursor=pointer]:
+                        - generic [ref=e145]: I would like to send an Invoice email to the traveler.
+                    - paragraph [ref=e147]:
+                      - checkbox "I would like to send an Itinerary email to the traveler." [ref=e148] [cursor=pointer]:
+                        - generic [ref=e151]: I would like to send an Itinerary email to the traveler.
+                    - generic [ref=e152]:
+                      - checkbox "I require airport transfer. (The request eligibility is based on travel policies)" [ref=e153] [cursor=pointer]:
+                        - generic [ref=e156]: I require airport transfer. (The request eligibility is based on travel policies)
+                      - generic [ref=e157]: 
+                    - generic [ref=e161] [cursor=pointer]:
+                      - text: I understand and agree to the rules and restriction of this fare, the Booking Policy , Privacy Policy and the
+                      - link "Terms & conditions." [ref=e162]:
+                        - /url: /Home/TncCorporate
+                - generic:
+                  - generic [ref=e163]:
+                    - heading "Add your next booking :" [level=4] [ref=e164]
+                    - paragraph [ref=e165]: Complete current booking now then proceed with next
+                  - generic [ref=e166]:
+                    - generic [ref=e167] [cursor=pointer]:
+                      - checkbox " Add Hotel"
+                      - generic [ref=e168]: 
+                      - emphasis [ref=e169]: Add Hotel
+                    - text:  Add
+                - generic [ref=e172]:
+                  - separator [ref=e173]
+                  - generic [ref=e174]:
+                    - 'heading "Total Price: SAR 586.50" [level=1] [ref=e175]'
+                    - text: (Including all taxes and fees)
+                  - button "Issue Ticket" [ref=e178] [cursor=pointer]: Issue Ticket
+        - generic [ref=e180]:
+          - generic [ref=e181]: "Booking Time Left: 29 Min : 20 Sec"
+          - generic [ref=e182]:
+            - generic [ref=e183]:
+              - text: Fare Breakdown
+              - generic [ref=e184]: Refundable
+            - table [ref=e186]:
+              - rowgroup [ref=e187]:
+                - row "Adult x 1 SAR 586.50 " [ref=e188] [cursor=pointer]:
+                  - cell "Adult x 1" [ref=e189]
+                  - cell "SAR 586.50 " [ref=e190]:
+                    - text: SAR 586.50
+                    - generic [ref=e192]: 
+                - row "Payment Fee SAR 0.00" [ref=e193]:
+                  - cell "Payment Fee" [ref=e194]
+                  - cell "SAR 0.00" [ref=e195]
+                - row "Baggage SAR 0.00" [ref=e196]:
+                  - cell "Baggage" [ref=e197]
+                  - cell "SAR 0.00" [ref=e198]
+                - row "Meal SAR 0.00" [ref=e199]:
+                  - cell "Meal" [ref=e200]
+                  - cell "SAR 0.00" [ref=e201]
+                - row "MarkUp SAR 0.00" [ref=e202]:
+                  - cell "MarkUp" [ref=e203]
+                  - cell "SAR 0.00" [ref=e204]
+                - row "Total VAT (Incl.) For All Pax SAR 76.50" [ref=e205]:
+                  - cell "Total VAT (Incl.) For All Pax" [ref=e206]:
+                    - text: Total VAT (Incl.)
+                    - generic [ref=e207]: For All Pax
+                  - cell "SAR 76.50" [ref=e208]
+                - row "Total Price Including all taxes and fees SAR 586.50" [ref=e209]:
+                  - cell "Total Price Including all taxes and fees" [ref=e210]:
+                    - strong [ref=e211]: Total Price
+                    - generic [ref=e212]: Including all taxes and fees
+                  - cell "SAR 586.50" [ref=e213]:
+                    - generic [ref=e214]: SAR 586.50
+          - text: 
+    - link "" [ref=e215] [cursor=pointer]:
+      - /url: "javascript:"
+      - generic [ref=e216]: 
+    - contentinfo [ref=e217]:
+      - article [ref=e219]:
+        - img "Logo" [ref=e221]
+        - generic [ref=e222]:
+          - heading "24/7 Support" [level=6] [ref=e223]
+          - paragraph [ref=e224]:
+            - link " 966114071121" [ref=e225] [cursor=pointer]:
+              - /url: tel:+966114071121
+              - generic [ref=e226]: 
+              - text: "966114071121"
+          - paragraph [ref=e227]:
+            - link " ATS.Travel@travelats.com" [ref=e228] [cursor=pointer]:
+              - /url: mailto:ATS.Travel@travelats.com
+              - generic [ref=e229]: 
+              - text: ATS.Travel@travelats.com
+        - img [ref=e232]
+      - paragraph [ref=e236]: © All rights reserved | 2026 | NEOM
+  - generic:
+    - generic:
+      - generic [ref=e238]:
+        - iframe [ref=e239]:
+          - button "Close message from company" [ref=f10e4] [cursor=pointer]:
+            - img [ref=f10e5]
+        - iframe [ref=e240]:
+          - button "Hi. Need any help?" [ref=f11e5] [cursor=pointer]
+      - iframe [ref=e241]:
+        - button "Open messaging window" [ref=f12e5] [cursor=pointer]:
+          - img [ref=f12e7]
+          - img [ref=f12e10]
+```
